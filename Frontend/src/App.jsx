@@ -7,7 +7,6 @@ import Footer from "./components/Footer";
 import HelpSection from "./components/Helpsection";
 import Landingpage from "./components/Landingpage";
 import ResumeUpload from "./pages/ResumeUpload";
-import Scan from "./pages/Scan";
 import { PrivateRoute } from "./components/PrivateRoute";
 
 const App = () => {
@@ -21,7 +20,6 @@ const App = () => {
         <Route path="/" element={<Dashboard />} />
         <Route path="/signin" element={<Signin />} />
         <Route path="/signup" element={<Signup />} />
-        <Route path="/scan" element={<Scan/>}/>
         <Route path="/upload" element={
       <PrivateRoute>
         <ResumeUpload />
