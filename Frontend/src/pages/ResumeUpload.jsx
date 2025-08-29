@@ -1,6 +1,5 @@
 import React from "react";
 import { useState } from "react";
-
 import axios from "axios";
 
 
@@ -9,7 +8,6 @@ const ResumeUpload = () => {
   const [message, setMessage] = useState("");
   const [loading, setLoading] = useState(false);
   const [dragOver, setDragOver] = useState(false);
-
 
   const handleFileChange = (e) => {
     setFile(e.target.files[0]);
@@ -40,7 +38,6 @@ const ResumeUpload = () => {
       setMessage("Please select or drop a file first!");
       return;
     }
-
     setLoading(true);
     setMessage("");
 
@@ -79,8 +76,6 @@ const ResumeUpload = () => {
           </div>
           <p className="mt-2 text-sm font-medium text-gray-700">Upload Resume</p>
         </div>
-
-        {/* Line */}
         <div className="w-20 h-0.5 bg-gray-300 mx-3"></div>
 
         {/* Step 2 */}
@@ -90,8 +85,6 @@ const ResumeUpload = () => {
           </div>
           <p className="mt-2 text-sm font-medium text-gray-700">Check ATS Score</p>
         </div>
-
-        {/* Line */}
         <div className="w-20 h-0.5 bg-gray-300 mx-3"></div>
 
         {/* Step 3 */}
@@ -162,37 +155,6 @@ const ResumeUpload = () => {
     <p className="mt-3 text-sm text-gray-500">Accepted formats: .pdf, .doc, .docx</p>
   </div>
 </div>
-
-
-      {/* Upload Box */}
-      {/* <div className="border-2 border-dashed border-blue-400 w-full max-w-3xl rounded-md bg-gray-50 shadow-md">
-        <div className="bg-gray-100 border-b border-blue-400 px-6 py-3 text-gray-700 font-semibold text-sm">
-          UPLOAD YOUR RESUME
-        </div>
-        <div className="flex flex-col items-center justify-center py-16">
-          <h2 className="text-lg font-semibold text-gray-900 mb-6">
-            Upload your resume to get started
-          </h2>
-          <input
-        type="file"
-        accept=".pdf,.doc,.docx"
-        onChange={handleFileChange}
-        className="mb-4"
-      />
-
-      <button
-        onClick={handleUpload}
-        disabled={loading}
-        className="bg-blue-500 hover:bg-blue-600 text-white px-6 py-2 rounded-md"
-      >
-        {loading ? "Uploading..." : "Upload"}
-      </button>
-
-      {message && <p className="mt-4 text-gray-700">{message}</p>}
-
-          <p className="mt-3 text-sm text-gray-500">as .pdf or .docx file</p>
-        </div>
-      </div> */}
     </div>
   );
 };

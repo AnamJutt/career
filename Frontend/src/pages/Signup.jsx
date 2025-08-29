@@ -9,7 +9,6 @@ const Signup = () => {
     const [password,setPassword]=useState('')
     const [message,setMessage]=useState('');
 
-
   const handleSubmit = async() => {
    const data={
     email:email,
@@ -84,23 +83,6 @@ const Signup = () => {
           <span className="mx-2 text-gray-400">OR</span>
           <hr className="flex-grow border-gray-300" />
         </div>
-
-        {/* Social Buttons */}
-        {/* <button
-          type="button"
-          className="w-full flex items-center justify-center gap-2 border border-gray-300 py-2 rounded-md mb-3 hover:bg-gray-100"
-        >
-          <FcGoogle className="text-lg" />
-          Continue with Google
-        </button> */}
-
-        {/* <button
-          type="button"
-          className="w-full flex items-center justify-center gap-2 border border-gray-300 py-2 rounded-md hover:bg-gray-100"
-        >
-          <FaFacebook className="text-blue-600 text-lg" />
-          Continue with Facebook
-        </button> */}
 
         {/* Footer link */}
         <p className="text-center text-gray-500 mt-6 text-sm">

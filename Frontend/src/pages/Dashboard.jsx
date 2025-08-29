@@ -25,14 +25,6 @@ export default function Home() {
               Scan and Get ATS Score
             </button>
           </Link>
-          
-
-          {/* <button className="bg-blue-600 hover:bg-blue-700 text-white  flex items-center gap-2 py-3 px-6 rounded-full text-lg font-medium mb-4">
-            <FaClipboardCheck />
-           Scan and Get ATS Score
-          </button> */}
-
-          
           <br/>
 
           <p className="text-sm text-gray-500">
@@ -48,12 +40,8 @@ export default function Home() {
             src={Hero}
             alt="Hero"
             className="max-w-full h-auto"
-           
           />
-
-          
         </div>
-
       </div>
     </section>
   );

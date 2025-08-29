@@ -9,25 +9,6 @@ export default function Landingpage() {
   const navigate = useNavigate();
 
      // Load user from localStorage
-  // useEffect(() => {
-  //   try {
-  //     const savedUser = localStorage.getItem("user");
-  //     if (savedUser) {
-  //       setUser(JSON.parse(savedUser));
-  //     }
-  //   } catch (err) {
-  //     console.error("Error loading user:", err);
-  //     localStorage.removeItem("user");
-  //   }
-  // }, []);
-
-  // const handleLogout = () => {
-  //   localStorage.removeItem("user");
-  //   localStorage.removeItem("token");
-  //   setUser(null);
-  //   navigate("/"); // redirect home
-  // };
-
    useEffect(() => {
     try {
       const savedUser  = localStorage.getItem("user");
@@ -113,21 +94,6 @@ export default function Landingpage() {
           )}
         </div>
 
-        {/* <div className="hidden sm:flex items-center gap-4">
-          <Link
-            to="/signup"
-            className="text-gray-700 font-medium hover:underline"
-          >
-            Join now
-          </Link>
-          <Link
-            to="/signin"
-            className="font-medium px-4 py-2 border border-blue-500 rounded-full text-blue-500 hover:bg-blue-50"
-          >
-            Sign in
-          </Link>
-        </div> */}
-
         {/* Mobile Menu Button */}
         <div className="sm:hidden">
           <button onClick={() => setMenuOpen(!menuOpen)}>
@@ -174,24 +140,5 @@ export default function Landingpage() {
         </div>
       )}
     </div>
-      /* {menuOpen && (
-        <div className="sm:hidden flex flex-col items-center gap-4 py-4 bg-white border-t border-gray-200">
-          <Link
-            to="/signup"
-            className="text-gray-700 font-medium hover:underline"
-            onClick={() => setMenuOpen(false)}
-          >
-            Join now
-          </Link>
-          <Link
-            to="/signin"
-            className="font-medium px-4 py-2 border border-blue-500 rounded-full text-blue-500 hover:bg-blue-50"
-            onClick={() => setMenuOpen(false)}
-          >
-            Sign in
-          </Link>
-        </div>
-      )}
-    </div> */
   );
 } 

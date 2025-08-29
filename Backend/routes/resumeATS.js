@@ -7,8 +7,6 @@ import { streamText } from "ai";
 ATSrouter.post("/api/chat", async (req, res) => {
   try {
     const { messages } = req.body; 
-
-
     const result = await streamText({
       model: google("models/gemini-1.5-flash"), 
       messages,
